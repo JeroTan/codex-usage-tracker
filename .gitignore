@@ -1,0 +1,8 @@
+.astro/
+.env
+.env.*
+.local-data/
+dist/
+node_modules/
+npm-debug.log*
+sample-acc.md
